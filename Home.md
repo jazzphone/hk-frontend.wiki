@@ -1,1 +1,48 @@
-Welcome to the hk-frontend wiki!
+Home Assistant dashboards inspired by Apple’s Home app: built from your own
+rooms and devices, and set up entirely in the UI.
+
+![A wall tablet at a fall sunset beside a phone at night](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/hero.webp)
+
+New here? **[Install](Install)**, then **[Your First Screen](Your-First-Screen)**.
+The sidebar has every page.
+
+## What you get
+
+- **Screens that build themselves.** A new screen is generated from your
+  floors, areas and devices: a header with the clock, weather and alarm state,
+  a row of status chips, a section of tiles per room, and a page per room. A
+  new light shows up on its own. ([Screens](Screens))
+- **Pages for what your home has.** Weather, Cameras, Security, Doors &
+  Windows, Climate, Lights, Water, Timers and Vacuums, each only when there is
+  something to show. ([Pages](Pages))
+- **One screen for every device.** The same screen works on a wall tablet, a
+  computer, an iPad and a phone; tiles and the weather reflow below 640 px.
+- **A live sky** behind every page that follows the weather and the time of
+  day, with seasonal decorations. ([Live Sky](Live-Sky))
+- **Glass tiles and detail sheets.** Tap a light, thermostat, lock, garage
+  door, speaker or vacuum and a sheet opens with the controls it needs.
+  ([Detail Sheets and Pop-ups](Detail-Sheets-and-Popups))
+- **A menu of pages and rooms**, open beside the page or behind a button, with
+  an optional Home Assistant section. ([Menu](Menu))
+- **HK Settings**, a settings page in the sidebar with a live preview of each
+  screen as a phone, an iPad, a wall tablet, a desktop or a car.
+  ([HK Settings](HK-Settings))
+- **Optional features:** whole-home [Music](Music), [Live TV](Live-TV),
+  [Clean Areas](Clean-Areas) and an [Alarm PIN](Alarm-PIN).
+- **Wall tablet support:** return to Home when idle, a photo screensaver, and
+  a full-screen kiosk look. ([Wall Tablets](Wall-Tablets))
+- **A card library** for dashboards you build yourself.
+  ([Card Library](Card-Library))
+
+## Where to go
+
+| If you want to | Read |
+|---|---|
+| Install it and make a first screen | [Install](Install) → [Your First Screen](Your-First-Screen) |
+| Shape a screen: its Home page, pages and menu | [Screens](Screens) and the pages under it |
+| Change how one accessory shows up | [Accessories](Accessories) |
+| Put a screen on a wall | [Wall Tablets](Wall-Tablets) |
+| Write your own dashboard with the cards | [Card Library](Card-Library) |
+| Use Apple’s font and glyphs | [Your Files](Your-Files) |
+| Fix something | [Troubleshooting](Troubleshooting) |
+| See every screen | [Gallery](Gallery) |
