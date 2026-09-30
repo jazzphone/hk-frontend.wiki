@@ -42,6 +42,7 @@ The sidebar has every page.
 | Shape a screen: its Home page, pages and menu | [Screens](Screens) and the pages under it |
 | Change how one accessory shows up | [Accessories](Accessories) |
 | Put a screen on a wall | [Wall Tablets](Wall-Tablets) |
+| Give a dashboard of your own the screensaver, the kiosk look, the sky | [Your Own Dashboard](Your-Own-Dashboard) |
 | Write your own dashboard with the cards | [Card Library](Card-Library) |
 | Use Apple’s font and glyphs | [Your Files](Your-Files) |
 | Fix something | [Troubleshooting](Troubleshooting) |

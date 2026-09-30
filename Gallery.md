@@ -23,6 +23,19 @@ camera pictures are blurred on purpose.
 | ![The Live TV guide](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-live-tv.png) | ![A custom page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy.png) |
 | Live TV ([Live TV](Live-TV)) | A [custom page](Pages#custom-pages) |
 
+![The photo screensaver, with the clock, weather and Home Status over the photo](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-screensaver.png)
+
+The [photo screensaver](Screensaver-and-Idle#5-add-the-photo-screensaver) (HK Frontend’s own fall sky standing in for a photo).
+
+| | |
+|---|---|
+| ![The forecast screensaver by day](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast.png) | ![The forecast screensaver at dusk](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-dusk.png) |
+| The [forecast](Screensaver-and-Idle#no-photos-the-forecast) by day | At dusk |
+
+![The forecast screensaver at night, with the season’s moon](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-night.png)
+
+By night.
+
 ## A computer, an iPad and a phone
 
 ![The Home screen on a computer, with the menu open beside it](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/desktop-home.png)
@@ -82,5 +95,9 @@ More: [Live Sky](Live-Sky).
 | Music | Live TV |
 | ![Clean Areas](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-clean-areas.png) | ![Alarm PIN](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-alarm-pin.png) |
 | Clean Areas | Alarm PIN |
+| ![Screensaver Options](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screensaver.png) | ![The menu tab’s three sizes](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/menu-tab-sizes.png) |
+| Screensaver Options | Menu Tab Size |
+| ![Header & Sidebar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-header-sidebar.png) | ![Your Own Dashboards](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-yaml-reference.png) |
+| Header & Sidebar | Your Own Dashboards |
 
 More: [HK Settings](HK-Settings).

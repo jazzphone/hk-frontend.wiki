@@ -33,6 +33,7 @@
 * [Screensaver & idle](Screensaver-and-Idle)
 
 **Build your own**
+* [Your own dashboard](Your-Own-Dashboard)
 * [Card library](Card-Library)
 * [Strategies & grid view](Strategies-and-Grid-View)
 * [Examples](Card-Examples)
