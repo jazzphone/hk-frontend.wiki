@@ -17,6 +17,7 @@
 
 **Look**
 * [Weather](Weather)
+* [Calendar](Calendar)
 * [Appearance](Appearance)
 * [The live sky](Live-Sky)
 * [Seasonal decorations](Seasonal-Decorations)

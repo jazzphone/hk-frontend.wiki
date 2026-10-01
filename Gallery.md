@@ -22,6 +22,10 @@ camera pictures are blurred on purpose.
 | Play Music ([Music](Music)) | Browse Music |
 | ![The Live TV guide](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-live-tv.png) | ![A custom page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy.png) |
 | Live TV ([Live TV](Live-TV)) | A [custom page](Pages#custom-pages) |
+| ![The Calendar page: the month](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar.png) | ![The Calendar page: the week](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-week.png) |
+| [Calendar](Calendar): the month | The week |
+| ![The Calendar page: the day](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-day.png) | ![A new event](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-new-event.png) |
+| The day | A new event |
 
 ![The photo screensaver, with the clock, weather and Home Status over the photo](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-screensaver.png)
 
@@ -35,6 +39,10 @@ The [photo screensaver](Screensaver-and-Idle#5-add-the-photo-screensaver) (HK Fr
 ![The forecast screensaver at night, with the season’s moon](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-night.png)
 
 By night.
+
+![The photo screensaver with the calendar pane down the right](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-screensaver-calendar.png)
+
+The [calendar pane](Screensaver-and-Idle#the-calendar-pane) beside the photo (sample events).
 
 ## A computer, an iPad and a phone
 
