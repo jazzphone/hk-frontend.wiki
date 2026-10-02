@@ -36,9 +36,16 @@ The [photo screensaver](Screensaver-and-Idle#5-add-the-photo-screensaver) (HK Fr
 | ![The forecast screensaver by day](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast.png) | ![The forecast screensaver at dusk](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-dusk.png) |
 | The [forecast](Screensaver-and-Idle#no-photos-the-forecast) by day | At dusk |
 
-![The forecast screensaver at night, with the season’s moon](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-night.png)
+![The forecast screensaver on a clear summer night: fireflies over the meadow and a shooting star](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-night.png)
 
-By night.
+By night: a shooting star, and fireflies in summer.
+
+| | |
+|---|---|
+| ![Halloween night on the forecast screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-halloween.png) | ![Christmas night on the forecast screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-christmas.png) |
+| [Halloween](Seasonal-Decorations#on-the-forecast-screensaver) | Christmas |
+| ![The Fourth of July on the forecast screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-july4.png) | ![A birthday on the forecast screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-forecast-birthday.png) |
+| The Fourth of July | A birthday |
 
 ![The photo screensaver with the calendar pane down the right](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-screensaver-calendar.png)
 
