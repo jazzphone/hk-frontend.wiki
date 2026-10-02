@@ -67,6 +67,8 @@ The [calendar pane](Screensaver-and-Idle#the-calendar-pane) beside the photo (sa
 | Lock | Garage door |
 | ![The alarm keypad pop-up](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/popup-alarm.png) | ![The doorbell pop-up](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/popup-doorbell.png) |
 | Alarm keypad | Doorbell |
+| ![Arrange in a tile’s settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-arrange.png) | ![Search all icons in a tile’s settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-icon-search.png) |
+| Arrange | Search all icons |
 
 ## The sky
 
@@ -107,5 +109,9 @@ More: [Live Sky](Live-Sky).
 | Screensaver Options | Menu Tab Size |
 | ![Header & Sidebar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-header-sidebar.png) | ![Your Own Dashboards](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-yaml-reference.png) |
 | Header & Sidebar | Your Own Dashboards |
+| ![Rooms, for all screens](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-rooms.png) | ![A room’s own settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-room.png) |
+| Rooms | A room |
+| ![A screen’s Rooms, Same as All Screens](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screen-rooms.png) | ![Arrange in a tile’s settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-arrange.png) |
+| A screen’s Rooms | Arrange |
 
 More: [HK Settings](HK-Settings).

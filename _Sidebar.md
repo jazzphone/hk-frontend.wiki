@@ -8,6 +8,7 @@
 **Screens**
 * [How screens work](Screens)
 * [The Home page](Home-Page)
+* [Rooms](Rooms)
 * [Status chips](Status-Chips)
 * [Cameras](Cameras)
 * [Pages](Pages)
