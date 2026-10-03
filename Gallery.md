@@ -10,7 +10,7 @@ camera pictures are blurred on purpose.
 |---|---|
 | ![A room page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-room.png) | ![The Lights page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-lights.png) |
 | A room | Lights |
-| ![The Climate page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-climate.png) | ![The Security page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-security.png) |
+| ![The Climate page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-climate.jpg) | ![The Security page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-security.png) |
 | Climate | Security |
 | ![The Doors & Windows page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-doors-windows.png) | ![The Water page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-water.png) |
 | Doors & Windows | Water |
@@ -50,6 +50,19 @@ By night: a shooting star, and fireflies in summer.
 ![The photo screensaver with the calendar pane down the right](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-screensaver-calendar.png)
 
 The [calendar pane](Screensaver-and-Idle#the-calendar-pane) beside the photo (sample events).
+
+## Climate summaries and lists
+
+These Climate screenshots use fictional rooms, devices and readings.
+
+![Climate on a wide page, with two thermostats side by side](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/desktop-climate.jpg)
+
+| | |
+|---|---|
+| ![Temperature sources in a Climate sheet](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-climate-temperature.jpg) | <img src="https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-climate-temperature.jpg" width="260" alt="The Temperature list on a phone"> |
+| Room-labelled sources | The same list on a phone |
+
+Source selection and exclusions: [Climate](Climate).
 
 ## A computer, an iPad and a phone
 

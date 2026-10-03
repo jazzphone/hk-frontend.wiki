@@ -12,6 +12,7 @@
 * [Status chips](Status-Chips)
 * [Cameras](Cameras)
 * [Pages](Pages)
+* [Climate](Climate)
 * [The menu](Menu)
 * [Detail sheets & pop-ups](Detail-Sheets-and-Popups)
 * [Accessories](Accessories)
