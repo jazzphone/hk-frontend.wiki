@@ -15,6 +15,7 @@
 * [Pages](Pages)
 * [Climate](Climate)
 * [The menu](Menu)
+* [The tab bar](Tab-Bar)
 * [Detail sheets & pop-ups](Detail-Sheets-and-Popups)
 * [Accessories](Accessories)
 
