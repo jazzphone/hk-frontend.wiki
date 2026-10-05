@@ -10,6 +10,7 @@
 * [The Home page](Home-Page)
 * [Rooms](Rooms)
 * [Status chips](Status-Chips)
+* [Status rows](Status-Rows)
 * [Cameras](Cameras)
 * [Pages](Pages)
 * [Climate](Climate)
@@ -30,6 +31,7 @@
 * [Live TV](Live-TV)
 * [Clean Areas](Clean-Areas)
 * [Alarm PIN](Alarm-PIN)
+* [Energy](Energy)
 
 **Wall tablets**
 * [Setting up a tablet](Wall-Tablets)

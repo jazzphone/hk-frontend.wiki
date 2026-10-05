@@ -20,8 +20,8 @@ camera pictures are blurred on purpose.
 | Weather | Cameras |
 | ![The Play Music page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-play-music.png) | ![The Browse Music page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-browse-music.png) |
 | Play Music ([Music](Music)) | Browse Music |
-| ![The Live TV guide](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-live-tv.png) | ![A custom page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy.png) |
-| Live TV ([Live TV](Live-TV)) | A [custom page](Pages#custom-pages) |
+| ![The Live TV guide](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-live-tv.png) | ![The Energy page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy.png) |
+| Live TV ([Live TV](Live-TV)) | [Energy](Energy) |
 | ![The Calendar page: the month](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar.png) | ![The Calendar page: the week](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-week.png) |
 | [Calendar](Calendar): the month | The week |
 | ![The Calendar page: the day](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-day.png) | ![A new event](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-new-event.png) |
@@ -101,6 +101,22 @@ Source selection and exclusions: [Climate](Climate).
 
 ![A Halloween night](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sky-halloween.png)
 
+[Realistic clouds](Live-Sky#realistic-clouds-in-every-weather) (every weather is on the Live Sky page):
+
+| | |
+|---|---|
+| ![Realistic clouds on a partly cloudy afternoon](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sky-realistic-clouds.jpg) | ![Realistic clouds near sunset](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sky-realistic-golden.jpg) |
+| A partly cloudy afternoon | Near sunset |
+
+[New Decorations](Seasonal-Decorations), woodland scenery for the seasons and holidays:
+
+| | |
+|---|---|
+| ![Halloween night in the woodland](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sky-new-halloween.jpg) | ![Christmas night in the woodland](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sky-new-christmas.jpg) |
+| Halloween | Christmas |
+| ![The autumn woodland](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sky-new-autumn.jpg) | ![A birthday in the woodland](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sky-new-birthday.jpg) |
+| Autumn | A birthday |
+
 More: [Live Sky](Live-Sky).
 
 ## HK Settings
@@ -115,8 +131,8 @@ More: [Live Sky](Live-Sky).
 | The preview at phone size | Accessories |
 | ![Custom chips](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-custom-chips.png) | ![Pop-ups](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-popups.png) |
 | Custom chips | Pop-ups |
-| ![Custom pages](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-pages.png) | ![What Counts](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-counts.png) |
-| Custom pages | What Counts |
+| ![Custom pages](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-pages.png) | ![Status & Chips](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-counts.png) |
+| Custom pages | Status & Chips |
 | ![Weather](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-weather.png) | ![Sky](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-sky.png) |
 | Weather | Sky |
 | ![A decoration with its preview](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-sky-theme.png) | ![Appearance](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-appearance.png) |
@@ -133,5 +149,9 @@ More: [Live Sky](Live-Sky).
 | Rooms | A room |
 | ![A screen’s Rooms, Same as All Screens](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screen-rooms.png) | ![Arrange in a tile’s settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-arrange.png) |
 | A screen’s Rooms | Arrange |
+| ![Status Rows](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-status-rows.png) | ![Energy](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-energy.png) |
+| Status Rows | Energy |
+| ![Energy’s devices](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-energy-devices.png) | ![The menu](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-menu.png) |
+| Energy’s devices | The menu |
 
 More: [HK Settings](HK-Settings).

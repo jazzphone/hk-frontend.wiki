@@ -17,18 +17,24 @@ The sidebar has every page.
   something to show. ([Pages](Pages))
 - **One screen for every device.** The same screen works on a wall tablet, a
   computer, an iPad and a phone; tiles and the weather reflow below 640 px.
+- **Status rows** under every room’s name and the Climate, Lights, Doors &
+  Windows, Water and Security pages’ titles, as the Home app has them.
+  ([Status Rows](Status-Rows))
 - **A live sky** behind every page that follows the weather and the time of
-  day, with seasonal decorations. ([Live Sky](Live-Sky))
+  day, with seasonal decorations, optional realistic clouds and woodland
+  [New Decorations](Seasonal-Decorations). ([Live Sky](Live-Sky))
 - **Glass tiles and detail sheets.** Tap a light, thermostat, lock, garage
   door, speaker or vacuum and a sheet opens with the controls it needs.
   ([Detail Sheets and Pop-ups](Detail-Sheets-and-Popups))
-- **A menu of pages and rooms**, open beside the page or behind a button, with
-  an optional Home Assistant section. ([Menu](Menu))
+- **A menu of pages and rooms**, open beside the page, behind a button or a
+  swipe from the left edge, with an optional Home Assistant section.
+  ([Menu](Menu))
 - **HK Settings**, a settings page in the sidebar with a live preview of each
   screen as a phone, an iPad, a wall tablet, a desktop or a car.
   ([HK Settings](HK-Settings))
 - **Optional features:** whole-home [Music](Music), [Live TV](Live-TV),
-  [Clean Areas](Clean-Areas) and an [Alarm PIN](Alarm-PIN).
+  [Clean Areas](Clean-Areas), an [Alarm PIN](Alarm-PIN), and an
+  [Energy](Energy) page built from Home Assistant’s Energy settings.
 - **Wall tablet support:** return to Home when idle, a photo screensaver, and
   a full-screen kiosk look. ([Wall Tablets](Wall-Tablets))
 - **A card library** for dashboards you build yourself.

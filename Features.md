@@ -1,4 +1,4 @@
-HK Frontend has four optional features. Each one is added on its own, can be
+HK Frontend has five optional features. Each one is added on its own, can be
 removed on its own, and none of them changes your dashboards when it is not
 there.
 
@@ -8,6 +8,7 @@ there.
 | [Live TV](Live-TV) | An HDHomeRun tuner’s channels, live with sound on your screens, with a guide | An HDHomeRun, ffmpeg on the Home Assistant host |
 | [Clean Areas](Clean-Areas) | “Clean these rooms,” sent to whichever vacuums reach them | Vacuums, with room maps for those that clean by area |
 | [Alarm PIN](Alarm-PIN) | A PIN in front of an alarm panel that takes no code of its own | An alarm panel |
+| [Energy](Energy) | An Energy page: whole-home power, today’s cost, daily use and a live tile per circuit | Home Assistant’s Energy settings (or power sensors you pick) |
 
 ## Adding a feature
 
