@@ -53,5 +53,6 @@
 * [Troubleshooting](Troubleshooting)
 * [Diagnostics & reporting](Diagnostics)
 * [Development](Development)
+* [Tools](Tools)
 
 **[Gallery](Gallery)**
