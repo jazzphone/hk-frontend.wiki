@@ -37,6 +37,7 @@
 **Wall tablets**
 * [Setting up a tablet](Wall-Tablets)
 * [Screensaver & idle](Screensaver-and-Idle)
+* [Sleep Screen](Sleep-Screen)
 
 **Build your own**
 * [Your own dashboard](Your-Own-Dashboard)

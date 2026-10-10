@@ -18,6 +18,8 @@ camera pictures are blurred on purpose.
 | Timers | Vacuums |
 | ![The Weather page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-weather.png) | ![The Cameras page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-cameras.png) |
 | Weather | Cameras |
+| ![A room’s cameras: one tall, two stacked](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-room-cameras.png) | ![A screen’s Cameras](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screen-cameras.png) |
+| A room’s [cameras](Cameras#on-a-rooms-page) | A screen’s Cameras settings |
 | ![The Play Music page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-play-music.png) | ![The Browse Music page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-browse-music.png) |
 | Play Music ([Music](Music)) | Browse Music |
 | ![The Live TV guide](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-live-tv.png) | ![The Energy page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy.png) |
@@ -152,7 +154,7 @@ More: [Live Sky](Live-Sky).
 | ![Screensaver Options](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screensaver.png) | ![The menu tab’s three sizes](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/menu-tab-sizes.png) |
 | Screensaver Options | Menu Tab Size |
 | ![Header & Sidebar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-header-sidebar.png) | ![Your Own Dashboards](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-yaml-reference.png) |
-| Header & Sidebar | Your Own Dashboards |
+| Home Assistant Header & Sidebar | Your Own Dashboards |
 | ![Rooms, for all screens](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-rooms.png) | ![A room’s own settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-room.png) |
 | Rooms | A room |
 | ![A screen’s Rooms, Same as All Screens](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screen-rooms.png) | ![Arrange in a tile’s settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-arrange.png) |
@@ -161,5 +163,9 @@ More: [Live Sky](Live-Sky).
 | Status Rows | Energy |
 | ![Energy’s devices](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-energy-devices.png) | ![The menu](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-menu.png) |
 | Energy’s devices | The menu |
+| ![Sleep Screen, decided by HK Frontend](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-sleep-screen.png) | ![A bedroom’s Sleep Screen: quiet hours, the display off](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-sleep-screen-bedroom.png) |
+| [Sleep Screen](Sleep-Screen) | A bedroom’s Sleep Screen |
+| ![Cameras, for all screens](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-cameras.png) | ![The menu on Tablets & Computers](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-menu-tablets.png) |
+| [Cameras](Cameras), for all screens | The menu by device |
 
 More: [HK Settings](HK-Settings).
