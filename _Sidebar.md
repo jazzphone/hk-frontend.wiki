@@ -33,6 +33,7 @@
 * [Clean Areas](Clean-Areas)
 * [Alarm PIN](Alarm-PIN)
 * [Energy](Energy)
+* [Notifications](Notifications)
 
 **Wall tablets**
 * [Setting up a tablet](Wall-Tablets)

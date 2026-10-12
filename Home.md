@@ -35,8 +35,10 @@ The sidebar has every page.
   screen as a phone, an iPad, a wall tablet, a desktop or a car.
   ([HK Settings](HK-Settings))
 - **Optional features:** whole-home [Music](Music), [Live TV](Live-TV),
-  [Clean Areas](Clean-Areas), an [Alarm PIN](Alarm-PIN), and an
-  [Energy](Energy) page built from Home Assistant’s Energy settings.
+  [Clean Areas](Clean-Areas), an [Alarm PIN](Alarm-PIN), an
+  [Energy](Energy) page built from Home Assistant’s Energy settings, and
+  [Notifications](Notifications): a banner at the top of the screens when
+  something happens at home, with a camera’s snapshot.
 - **Wall tablet support:** return to Home when idle, a full-screen kiosk look,
   and a screensaver of your photos or the forecast over a landscape that
   dresses up for the holidays, with the clock, what's playing, the timers,
