@@ -6,6 +6,10 @@ camera pictures are blurred on purpose.
 
 ![The Home screen on a wall tablet](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-home.png)
 
+![The Home screen on a wall tablet in the Tinted look](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-home-tinted.png)
+
+Home in the [Tinted](Appearance#tinted) look: the Home app’s flat dark plates, nothing blurred.
+
 | | |
 |---|---|
 | ![A room page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-room.png) | ![The Lights page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-lights.png) |
@@ -22,12 +26,14 @@ camera pictures are blurred on purpose.
 | A room’s [cameras](Cameras#on-a-rooms-page) | A screen’s Cameras settings |
 | ![The Music page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-music.png) | ![Home with the Now Playing bar and the Timer Bar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-home-media-bar.png) |
 | [Music](Music) | The [Now Playing bar](Music#the-now-playing-bar) and Timer Bar |
-| ![The Live TV guide](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-live-tv.png) | ![The Energy page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy.png) |
-| Live TV ([Live TV](Live-TV)) | [Energy](Energy) |
+| ![The Live TV guide](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-live-tv.png) | ![The Energy page on Now](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy.png) |
+| Live TV ([Live TV](Live-TV)) | [Energy](Energy): Now |
 | ![The Calendar page: the month](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar.png) | ![The Calendar page: the week](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-week.png) |
 | [Calendar](Calendar): the month | The week |
 | ![The Calendar page: the day](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-day.png) | ![A new event](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-new-event.png) |
 | The day | A new event |
+| ![The Energy page on This Month, with Your Month as a calendar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy-month.png) | |
+| [Energy](Energy): This Month | |
 
 ![The photo screensaver, with the clock, weather and Home Status over the photo](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-screensaver.png)
 
@@ -71,7 +77,7 @@ These Climate screenshots use fictional rooms, devices and readings.
 | | |
 |---|---|
 | ![Temperature sources in a Climate sheet](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-climate-temperature.jpg) | <img src="https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-climate-temperature.jpg" width="260" alt="The Temperature list on a phone"> |
-| Room-labelled sources | The same list on a phone |
+| Room-labeled sources | The same list on a phone |
 
 Source selection and exclusions: [Climate](Climate).
 
@@ -110,6 +116,8 @@ scrolled, the bar folds into one small button.
 | Alarm keypad | Doorbell |
 | ![Arrange in a tile’s settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-arrange.png) | ![Search all icons in a tile’s settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-icon-search.png) |
 | Arrange | Search all icons |
+| ![A sheet’s graph with a finger on it, its value at the top](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/sheet-graph-hover.png) | |
+| [A graph’s value](Detail-Sheets-and-Popups) under your finger | |
 
 ## The sky
 
@@ -152,8 +160,8 @@ More: [Live Sky](Live-Sky).
 | The preview at phone size | Accessories |
 | ![Custom chips](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-custom-chips.png) | ![Pop-ups](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-popups.png) |
 | Custom chips | Pop-ups |
-| ![Custom pages](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-pages.png) | ![Status & Chips](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-counts.png) |
-| Custom pages | Status & Chips |
+| ![Custom pages](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-pages.png) | ![What Counts](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-counts.png) |
+| Custom pages | What Counts |
 | ![Weather](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-weather.png) | ![Sky](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-sky.png) |
 | Weather | Sky |
 | ![A decoration with its preview](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-sky-theme.png) | ![Appearance](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-appearance.png) |
@@ -180,7 +188,9 @@ More: [Live Sky](Live-Sky).
 | [Cameras](Cameras), for all screens | The menu by device |
 | ![Notifications](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-notifications.png) | ![A notification category](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-notifications-categories.png) |
 | [Notifications](Notifications) | A category |
-| ![Glass Style with Blur Mode](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-glass-style.png) | ![A screen’s Behavior](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screen-behavior.png) |
-| [Glass Style](Appearance#blur-mode) | A screen’s [Behavior](Screens#behavior) |
+| ![Glass Style: Glass, Frosted, Tinted and Blur, with Blur Mode](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-glass-style.png) | ![A screen’s Behavior](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screen-behavior.png) |
+| [Glass Style](Appearance#every-screen) | A screen’s [Behavior](Screens#behavior) |
+| ![The Calendars notification category](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-notifications-calendars.png) | |
+| [Calendars](Notifications#calendars) notifications | |
 
 More: [HK Settings](HK-Settings).
