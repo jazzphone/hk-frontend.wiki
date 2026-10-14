@@ -36,8 +36,8 @@ Home in the [Tinted](Appearance#tinted) look: the Home app’s flat dark plates,
 | The day | A new event |
 | ![The Energy page on This Month, with Your Month as a calendar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy-month.png) | ![The Power page: the grid, the house and the battery right now](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-power.png) |
 | [Energy](Energy): This Month | The [Power page](Energy#the-power-page) |
-| ![Home over a photo of your own](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-background-photo.png) | |
-| A [Photo background](Live-Sky) | |
+| ![Home over a photo of your own](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-background-photo.png) | ![Home over one of HK Frontend's Landscapes](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-background-landscapes.png) |
+| A [Photo background](Live-Sky) | [Landscapes](Live-Sky#landscapes) as the background |
 
 ![The photo screensaver, with the clock, weather and Home Status over the photo](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-screensaver.png)
 
@@ -51,6 +51,8 @@ The [photo screensaver](Screensaver-and-Idle#5-add-the-photo-screensaver) (one o
 |---|---|
 | ![Night Mode: the clock a dim red on black](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-clock-night.png) | ![A mosaic of four photos](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-mosaic.png) |
 | Night Mode | A mosaic (public-domain photos standing in for yours) |
+| ![Home Energy on the screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-home-energy.png) | ![Additional Screens over the clock](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-saver-additional.png) |
+| [Home Energy](Screensaver-and-Idle#home-energy-and-additional-screens) | Additional Screens |
 
 | | |
 |---|---|
