@@ -53,6 +53,8 @@ The [photo screensaver](Screensaver-and-Idle#5-add-the-photo-screensaver) (one o
 | Night Mode | A mosaic (public-domain photos standing in for yours) |
 | ![Home Energy on the screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-home-energy.png) | ![Additional Screens over the clock](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-saver-additional.png) |
 | [Home Energy](Screensaver-and-Idle#home-energy-and-additional-screens) | Additional Screens |
+| ![The Weather screen on the screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-weather.png) | |
+| [Weather](Screensaver-and-Idle#weather) on the screensaver | |
 
 | | |
 |---|---|
