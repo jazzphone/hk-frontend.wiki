@@ -32,12 +32,23 @@ Home in the [Tinted](Appearance#tinted) look: the Home app’s flat dark plates,
 | [Calendar](Calendar): the month | The week |
 | ![The Calendar page: the day](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-day.png) | ![A new event](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-new-event.png) |
 | The day | A new event |
-| ![The Energy page on This Month, with Your Month as a calendar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy-month.png) | |
-| [Energy](Energy): This Month | |
+| ![The Energy page on This Month, with Your Month as a calendar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy-month.png) | ![The Power page: the grid, the house and the battery right now](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-power.png) |
+| [Energy](Energy): This Month | The [Power page](Energy#the-power-page) |
+| ![Home over a photo of your own](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-background-photo.png) | |
+| A [Photo background](Live-Sky) | |
 
 ![The photo screensaver, with the clock, weather and Home Status over the photo](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-screensaver.png)
 
 The [photo screensaver](Screensaver-and-Idle#5-add-the-photo-screensaver) (HK Frontend’s own fall sky standing in for a photo).
+
+![Six of the screensaver's clock styles: Classic, Flip, Analog, Nixie Tubes, Dot Matrix and Big Serif over the photos](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-clock-faces.png)
+
+[A clock](Screensaver-and-Idle#a-clock) in place of the photos: six of its fifteen styles.
+
+| | |
+|---|---|
+| ![Night Mode: the clock a dim red on black](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-clock-night.png) | ![A mosaic of four photos](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-mosaic.png) |
+| Night Mode | A mosaic (HK’s own sky standing in for photos) |
 
 | | |
 |---|---|
@@ -93,8 +104,8 @@ Source selection and exclusions: [Climate](Climate).
 |---|---|---|
 | ![The Home screen on a phone, with the tab bar along the bottom](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-home.png) | ![A room page on a phone](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-room.png) | ![A light’s detail sheet on a phone](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-sheet-light.png) |
 | Home | A room | A detail sheet |
-| ![The Music page on a phone](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-music.png) | | |
-| [Music](Music) | | |
+| ![The Music page on a phone](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-music.png) | ![The Power page on a phone](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-power.png) | |
+| [Music](Music) | [Power](Energy#the-power-page) | |
 
 The [tab bar](Tab-Bar): More holds the pages that don't fit and every room;
 scrolled, the bar folds into one small button.
@@ -160,8 +171,8 @@ More: [Live Sky](Live-Sky).
 | The preview at phone size | Accessories |
 | ![Custom chips](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-custom-chips.png) | ![Pop-ups](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-popups.png) |
 | Custom chips | Pop-ups |
-| ![Custom pages](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-pages.png) | ![What Counts](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-counts.png) |
-| Custom pages | What Counts |
+| ![Custom pages](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-pages.png) | ![Accessories: a type's page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-accessories-type.png) |
+| Custom pages | [A type’s page](Accessories#types) |
 | ![Weather](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-weather.png) | ![Sky](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-sky.png) |
 | Weather | Sky |
 | ![A decoration with its preview](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-sky-theme.png) | ![Appearance](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-appearance.png) |
@@ -190,7 +201,13 @@ More: [Live Sky](Live-Sky).
 | [Notifications](Notifications) | A category |
 | ![Glass Style: Glass, Frosted, Tinted and Blur, with Blur Mode](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-glass-style.png) | ![A screen’s Behavior](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screen-behavior.png) |
 | [Glass Style](Appearance#every-screen) | A screen’s [Behavior](Screens#behavior) |
-| ![The Calendars notification category](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-notifications-calendars.png) | |
-| [Calendars](Notifications#calendars) notifications | |
+| ![The Calendars notification category](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-notifications-calendars.png) | ![The Alarm notification category](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-notifications-alarms.png) |
+| [Calendars](Notifications#calendars) notifications | [Alarm](Notifications#alarm) notifications |
+| ![Status Chips, for all screens](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-status-chips.png) | ![The Power Page's settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-power.png) |
+| [Status Chips](Status-Chips) | [Power Page](Energy#power-page-settings) |
+| ![Wall Tablets](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-wall-tablets.png) | ![One wall tablet's page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-tablet.png) |
+| [Wall Tablets](Wall-Tablets) | A tablet’s page |
+| ![The screensaver's Clock Style](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-clock-style.png) | |
+| [Clock Style](Screensaver-and-Idle#a-clock) | |
 
 More: [HK Settings](HK-Settings).

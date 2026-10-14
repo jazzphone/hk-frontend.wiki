@@ -33,11 +33,15 @@
 * [Clean Areas](Clean-Areas)
 * [Alarm PIN](Alarm-PIN)
 * [Energy](Energy)
+* [The Power page](Energy#the-power-page)
 * [Notifications](Notifications)
 
 **Wall tablets**
 * [Setting up a tablet](Wall-Tablets)
+* [A tablet’s page](Wall-Tablets#a-tablets-page)
 * [Screensaver & idle](Screensaver-and-Idle)
+* [Screensaver settings](Screensaver-and-Idle#screensaver-settings)
+* [A clock](Screensaver-and-Idle#a-clock)
 * [Sleep Screen](Sleep-Screen)
 
 **Build your own**
