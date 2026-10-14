@@ -26,6 +26,8 @@ Home in the [Tinted](Appearance#tinted) look: the Home app’s flat dark plates,
 | A room’s [cameras](Cameras#on-a-rooms-page) | A screen’s Cameras settings |
 | ![The Music page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-music.png) | ![Home with the Now Playing bar and the Timer Bar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-home-media-bar.png) |
 | [Music](Music) | The [Now Playing bar](Music#the-now-playing-bar) and Timer Bar |
+| ![Plays on: the Speakers panel under it, rooms ticked for the next pick](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-music-plays-on.png) | ![The Music page on a wide desk screen with its Speakers column](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/desk-music.png) |
+| [Plays on](Music#what-you-see): what's ticked is where it plays | The Speakers column on a wide desk |
 | ![The Live TV guide](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-live-tv.png) | ![The Energy page on Now](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-energy.png) |
 | Live TV ([Live TV](Live-TV)) | [Energy](Energy): Now |
 | ![The Calendar page: the month](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar.png) | ![The Calendar page: the week](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-calendar-week.png) |
@@ -39,16 +41,16 @@ Home in the [Tinted](Appearance#tinted) look: the Home app’s flat dark plates,
 
 ![The photo screensaver, with the clock, weather and Home Status over the photo](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-screensaver.png)
 
-The [photo screensaver](Screensaver-and-Idle#5-add-the-photo-screensaver) (HK Frontend’s own fall sky standing in for a photo).
+The [photo screensaver](Screensaver-and-Idle#5-add-the-photo-screensaver) (one of HK Frontend’s own [Landscapes](Screensaver-and-Idle#landscapes) standing in for a photo).
 
-![Six of the screensaver's clock styles: Classic, Flip, Analog, Nixie Tubes, Dot Matrix and Big Serif over the photos](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-clock-faces.png)
+![Six of the screensaver's clock styles: Classic, Flip, Analog, Nixie Tubes, Dot Matrix and Big Serif over the Landscapes](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-clock-faces.png)
 
 [A clock](Screensaver-and-Idle#a-clock) in place of the photos: six of its fifteen styles.
 
 | | |
 |---|---|
 | ![Night Mode: the clock a dim red on black](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-clock-night.png) | ![A mosaic of four photos](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-mosaic.png) |
-| Night Mode | A mosaic (HK’s own sky standing in for photos) |
+| Night Mode | A mosaic (public-domain photos standing in for yours) |
 
 | | |
 |---|---|
