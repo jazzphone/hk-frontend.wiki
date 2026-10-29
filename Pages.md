@@ -5,7 +5,7 @@ A generated screen has a page for each kind of thing your home has, a page for
 every room, and any custom pages you add. The status chips, the scene pills and
 the menu open them; a back button returns to Home.
 
-![The Lights page, room by room](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-lights.png)
+![The Lights page, room by room](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-lights.webp)
 
 ## Category pages
 
@@ -36,9 +36,9 @@ doors are on Security.
 
 | | | |
 |---|---|---|
-| ![The Weather page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-weather.png) | ![The Security page: the alarm keypad with the locks and garage door beside it](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-security.png) | ![The Climate page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-climate.jpg) |
+| ![The Weather page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-weather.webp) | ![The Security page: the alarm keypad with the locks and garage door beside it](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-security.webp) | ![The Climate page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-climate.webp) |
 | Weather | Security | Climate |
-| ![The Doors & Windows page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-doors-windows.png) | ![The Water page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-water.png) | ![The Timers page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-timers.png) |
+| ![The Doors & Windows page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-doors-windows.webp) | ![The Water page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-water.webp) | ![The Timers page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/tablet-timers.webp) |
 | Doors & Windows | Water | Timers |
 
 Every page, on a tablet and a phone: [Gallery](Gallery).
@@ -70,7 +70,7 @@ show: a page for your garden, say. It belongs to HK Frontend, not to any one das
 5. On each screen that should show it, open **Pages** and add it from
    **More**.
 
-![The Custom Pages page in HK Settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-pages.png)
+![The Custom Pages page in HK Settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-pages.webp)
 
 A chip whose page has the same address opens it: the Energy chip opens a
 custom page at `energy`.

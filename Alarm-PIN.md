@@ -12,7 +12,7 @@ Five wrong PINs in a row lock the PIN panel for 15 minutes; until then even
 the right PIN is refused, with “Too many wrong codes”. A right PIN before the
 fifth starts the count again.
 
-![The alarm keypad sheet on a wall tablet](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/popup-alarm.png)
+![The alarm keypad sheet on a wall tablet](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/popup-alarm.webp)
 
 ## Set it up
 
@@ -62,7 +62,7 @@ The **gear** on an Alarm PIN item (“Front Door Alarm PIN”):
 **Keypad Panel**, **Use on All Screens** (shown when General → Alarm Panel is another panel; it points every screen at this PIN panel), and **Remove PIN**. **Add PIN** protects
 another one.
 
-![The Alarm PIN settings on the HK Settings page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-alarm-pin.png)
+![The Alarm PIN settings on the HK Settings page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-alarm-pin.webp)
 
 ## The PIN is never stored
 

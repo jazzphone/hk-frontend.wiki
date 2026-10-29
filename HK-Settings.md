@@ -7,7 +7,7 @@ Each topic’s settings are on that topic’s page (the menu’s on [Menu](Menu)
 the weather’s on [Weather](Weather), and so on). This page is how HK Settings
 itself works.
 
-![HK Settings: the list of screens and settings on the left, the Overview page on the right](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-overview.png)
+![HK Settings: the list of screens and settings on the left, the Overview page on the right](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-overview.webp)
 
 ## Open it
 
@@ -30,11 +30,11 @@ bookmarks work.
 | **Overview** | Where settings live, the Setup Check status, and counts of your screens, customized accessories, pop-ups and custom pages | — |
 | **Screens** | One page per screen, then **Add Screen** | That screen only |
 | **Pages** | One page per page the house has, in the menu’s order: **Climate**, **Lights**, **Security**, **Water**, **[Energy](Energy)**, **[Power](Energy#the-power-page)**, **Timers**, **Vacuums**, **Music**, **[Cameras](Cameras)**, **Calendar**, **Weather**, **Live TV** (**Doors & Windows** too, in a home with no alarm). See [Pages](#pages). | Every screen that shows the page |
-| **All Screens** | **Appearance**, **[Sky / Background](Live-Sky)**, **[Screensaver](Screensaver-and-Idle#screensaver-settings)**, **Now Playing**, **[Notifications](Notifications)**, **Menu**, **[Rooms](Rooms)** (with the room pages’ [status row](Status-Rows)), **[Status Chips](Status-Chips)**, **[Wall Tablets](Wall-Tablets#wall-tablets-settings)** (each tablet its own page, then **Add Tablet…**) | Every screen |
+| **All Screens** | **Appearance** (with **[Sky / Background](Live-Sky)** under it), **[Screensaver](Screensaver-and-Idle#screensaver-settings)**, **Now Playing**, **[Notifications](Notifications)**, **Menu**, **[Rooms](Rooms)** (with the room pages’ [status row](Status-Rows)), **[Status Chips](Status-Chips)**, **[Wall Tablets](Wall-Tablets#wall-tablets-settings)** (each tablet its own page, then **Add Tablet…**) | Every screen |
 | **Library** | **[Accessories](Accessories#accessories-settings)** (by [type](Accessories#types), then by room, with [Hidden Accessories](Accessories#hidden-accessories) and [Added Accessories](Accessories#added-accessories)), **Pop-ups**, **Custom Pages**, **Custom Chips** | Every screen that uses them |
 | **System** | **Advanced**, **Setup Check** | — |
 
-![The Screens list in HK Settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screen.png)
+![The Screens list in HK Settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screen.webp)
 
 A screen’s page shows a live preview of that screen beside its settings (above
 them on a narrower window). Changes show in the preview within seconds.
@@ -47,7 +47,7 @@ used at, and remembers your last choice for each screen in that browser.
 When the preview column is too narrow for the full names, the two tablet
 sizes read **Portrait** and **Landscape**.
 
-![A screen’s preview at phone size](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-preview-phone.png)
+![A screen’s preview at phone size](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-preview-phone.webp)
 **Open Screen** opens the screen itself in a new tab.
 
 ## How the controls behave
@@ -65,8 +65,9 @@ sizes read **Portrait** and **Landscape**.
   (*Blur*), until you choose one for that screen, and
   its amount sliders are marked *Same as All Screens* until you move them.
   Once it has its own, it reads *Just This Screen*, and a **Reset to All
-  Screens (50%)** button follows All Screens again. A screen that follows All
-  Screens’ Menu Settings, Rooms or Cameras lists the values it takes, in place, under
+  Screens (50%)** button follows All Screens again. The menu’s settings work
+  the same way, one at a time. A screen that follows All
+  Screens’ Rooms or Cameras lists the values it takes, in place, under
   **From All Screens**, ending with a link to that All Screens page.
 - **Lists work the same way everywhere** (status chips, cameras, scenes,
   favorites, rooms, pages, Discover rows, a room’s tile order):
@@ -238,7 +239,7 @@ optional, and each has a fallback.
 
 ## Sky / Background
 
-**All Screens → Sky / Background** starts with the **Background**: **Live
+**All Screens → Appearance → Sky / Background** starts with the **Background**: **Live
 Sky** (the moving sky), **Color** (a still color, by day and by night),
 **Photo** (a photo of your own) or **Landscapes** (HK Frontend’s own photos:
 a new one each time the screen wakes, on a schedule, or the same one, with
