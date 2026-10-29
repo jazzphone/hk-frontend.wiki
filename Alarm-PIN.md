@@ -8,6 +8,10 @@ refused with Home Assistant’s own error, so every keypad says “Wrong code”
 HK Frontend’s keypad, Home Assistant’s alarm card, the companion app, and
 voice.
 
+Five wrong PINs in a row lock the PIN panel for 15 minutes; until then even
+the right PIN is refused, with “Too many wrong codes”. A right PIN before the
+fifth starts the count again.
+
 ![The alarm keypad sheet on a wall tablet](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/popup-alarm.png)
 
 ## Set it up
@@ -26,7 +30,7 @@ voice.
    `alarm_control_panel.home_alarm_pin`. Its `protects` attribute names the
    alarm it stands in front of.
 4. Point your keypads at the **PIN panel**, not the alarm:
-   - HK Frontend’s screens: **HK Settings → General → Alarm Panel** (the
+   - HK Frontend’s screens: **HK Settings → Pages → Security → Alarm Panel** (the
      Alarm PIN page under Features has a button that does the same).
    - Home Assistant’s own alarm cards and your voice assistants.
 
@@ -53,7 +57,7 @@ The **gear** on an Alarm PIN item (“Front Door Alarm PIN”):
 | New PIN, New PIN again | Type a new PIN twice to change it. Leave both empty to keep the current one. |
 | Require the PIN to arm | As above. |
 
-**HK Settings → Features → Alarm PIN** lists every protected alarm, each with
+**HK Settings → Pages → Security** lists every protected alarm, each with
 **Change PIN**, **PIN to Arm**, **Protects** (move it to another alarm), its
 **Keypad Panel**, **Use on All Screens** (shown when General → Alarm Panel is another panel; it points every screen at this PIN panel), and **Remove PIN**. **Add PIN** protects
 another one.

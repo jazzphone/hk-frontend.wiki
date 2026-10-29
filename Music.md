@@ -153,7 +153,7 @@ radio, Favorite podcasts, Most played, Most played songs, Most played playlists,
 Most played artists, Recently added, Recently added playlists, Recently added
 songs, Newest albums, Albums at random.
 
-**HK Settings → Features → Music** holds these; the gear on the Music item
+**HK Settings → Pages → Music** holds these; the gear on the Music item
 under **Settings → Devices & services → HK Frontend** has the first three, and
 **Add music preset** and **Add music playlist** at the top of that page add
 the others. Deleting a preset leaves the group in Music Assistant; deleting a
@@ -217,6 +217,12 @@ under the song, and no extra band above the home indicator. On the
 phone’s Music page the bar is the page’s mini player, even on a screen
 without On Every Page: it has no Browse, and its Speakers opens the page’s
 own panel.
+
+**On a Home Grid** a Now Playing block has the same **Speakers** and
+**Browse**, but either one turns the block over: its back grows into the
+screensaver’s panel, Speakers, Volume, Queue and Browse together, with what
+is playing at its foot. A tap outside, its X or Escape turns it back. See
+[Home Grid](Home-Grid).
 
 Quick timers need HK Frontend’s optional timer helpers; see
 [Your First Screen](Your-First-Screen#what-next).

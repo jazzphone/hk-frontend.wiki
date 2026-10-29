@@ -9,7 +9,13 @@ the one in iOS apps. It is a second way around a screen, next to the
   screen shows up to eight tabs.
 - **Rooms:** every room, in the menu's room order, as icons like the pages.
   By default the rooms are a section of More, under its pages. A phone
-  shows five, as Apple Music does: Home, three more tabs and More.
+  shows five, as Apple Music does: Home, three more tabs and More (2 to 4
+  with the phone's own **Tabs in Bar**, [below](#position)).
+
+**To change the order,** use Edit mode ([Arrange a page](Accessories#the-menu-the-tab-bar-and-the-room-order)):
+drag a tab along the bar, drop a tab on **More** to move it past the tabs
+that fit, or drag a page from More onto the bar. The menu follows, since it
+is the same list.
 
 With the screen's **Home Assistant Section** on, More has it too, after the pages and above Rooms:
 Integrations, Automations and Settings (for admins), Notifications, **Show
@@ -75,10 +81,15 @@ Settings) puts the bar:
 **Tabs in Bar** (along the bottom or the top) and **Tabs in Rail** (down
 the left or the right) set how many pages get a tab of their own: 2 to 8,
 6 unless you choose. Home and More always have theirs and aren't counted.
-A phone shows Home, 3 pages and More at most, and a short window fits
-fewer down a rail. The bar is only as big as its tabs; opening More grows
+A phone has its own **Tabs in Bar** (Menu → Phones): 2 to 4 pages, 3
+unless you choose. Four fit an iPhone 390 px or wider, with longer names
+shortened; a narrower phone shows what fits and puts the rest in More. A
+short window fits fewer down a rail. The bar is only as big as its tabs; opening More grows
 it into More's size in the same motion (a rail stretches to the screen's
 height), and closing shrinks it back.
+
+A side rail needs width beside it: a window narrower than 640 px (a phone held upright) keeps the bar along the
+bottom. A phone held sideways is wide enough and short, so it has the rail its screen asks for.
 
 ## Size
 
@@ -103,6 +114,16 @@ bar's thickness ÷ 15 -- 4 px on a phone's Medium bar (as Apple Music's), 4.8
 px on a tablet's, about 4.3 and 5.3 px at Small and Large. Everything around the bar follows the size too:
 the small button it shrinks to, the Rooms button, where More opens, and the
 room Adjust Content makes.
+
+Beside a **Home Grid**, a rail takes its width from the grid, which fits itself to the room it has and keeps the
+screen's full height, rather than easing the page aside. While the rail rests as its small button (**Start Small**)
+or is hidden, the grid takes the whole width and centres on the screen; the rail's strip comes back as it opens.
+
+## Labels
+
+**Labels** chooses **Icons and Names** (the default) or **Icons Only**. Icons Only drops the names for a bar 10 px
+thinner (a rail 10 px narrower, its tabs 10 px shorter) at every size, with the icons 2 px larger. Each tab keeps its
+name for screen readers. On a phone on its side (a nightstand Home Grid), an icon-only rail leaves the most room.
 
 ## Adjust Content
 

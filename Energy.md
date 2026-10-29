@@ -71,8 +71,8 @@ blur); on a phone the strip is just the tabs.
 
 | | |
 |---|---|
-| <img src="https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-energy.jpg" width="260" alt="The Energy page on a phone"> | ![HK Settings → Features → Energy](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-energy.png) |
-| On a phone | **HK Settings → Features → Energy** |
+| <img src="https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/phone-energy.jpg" width="260" alt="The Energy page on a phone"> | ![HK Settings → Pages → Energy](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-energy.png) |
+| On a phone | **HK Settings → Pages → Energy** |
 
 ## What it starts from
 
@@ -149,7 +149,8 @@ on a backdrop of its own.
   its cabinet and a car in the driveway glowing while it charges, each
   figure floating over its part of the house. Only what the house has is
   drawn: no panels without solar, no cabinet without a battery, no car
-  unless one is home. Tap a figure for its sheet. Prefer lines? **Picture →
+  unless one is home, and no charging cable unless a car at home is
+  plugged in (by its cable sensor, if it has one) or charging. Tap a figure for its sheet. Prefer lines? **Picture →
   A Flow Chart** shows the grid, the house and the battery as a flow chart
   instead.
 - **The status** in sentences beside **the house battery**, then **The
@@ -232,7 +233,7 @@ lists a custom page at that address shows the Power page in its place.
 
 ## Settings
 
-**HK Settings → Features → Energy**:
+**HK Settings → Pages → Energy**:
 
 | Setting | Default | What it does |
 |---|---|---|

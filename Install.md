@@ -2,6 +2,11 @@ Install HK Frontend from HACS and add the integration. It takes about five
 minutes; then [Your First Screen](Your-First-Screen) makes a screen from
 your rooms and devices.
 
+Want the same screens with people and roles, wall tablets that sign
+themselves in and an audit log, on a server of their own? That is
+[Mantel](https://github.com/jazzphone/mantel/wiki/Install), HK Frontend's
+sibling; the two can run together: [HK Frontend and Mantel](HK-Frontend-and-Mantel).
+
 ## Before you start
 
 You need:
@@ -21,7 +26,7 @@ Optional, for the features that use them:
 | [Live TV](Live-TV) | An HDHomeRun tuner, and ffmpeg on the Home Assistant host (Home Assistant OS and Container already include it) |
 | [Clean Areas](Clean-Areas) | Vacuums with room maps in Home Assistant |
 | [Wall tablets](Wall-Tablets) | [Fully Kiosk Browser](https://www.fully-kiosk.com) on the tablets (the photo screensaver and hiding Home Assistant’s header are built in) |
-| A radar map on the Weather page | [Weather Radar Card](https://github.com/Makin-Things/weather-radar-card) from HACS |
+| A radar map on the Weather page | Internet access; enable HK’s built-in radar in **HK Settings → Pages → Weather → Radar Map** (no HACS radar card or API key needed) |
 
 ## Install with HACS
 

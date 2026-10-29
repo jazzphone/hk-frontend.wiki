@@ -4,10 +4,12 @@
 * [Install](Install)
 * [Your first screen](Your-First-Screen)
 * [HK Settings](HK-Settings)
+* [HK Frontend and Mantel](HK-Frontend-and-Mantel)
 
 **Screens**
 * [How screens work](Screens)
 * [The Home page](Home-Page)
+* [Home Grid](Home-Grid)
 * [Rooms](Rooms)
 * [Status chips](Status-Chips)
 * [Status rows](Status-Rows)

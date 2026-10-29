@@ -66,7 +66,8 @@ menu’s settings: **Tablets & Computers**
 holds the tablet menu’s own settings (Button Style, Keep Open Down To, Time &
 Weather in Menu, the tablet’s edge tab size, its tab bar and More), and
 **Phones** the phone’s (its Button Style, its edge tab size, how its tab bar
-behaves while scrolling, and More’s style and rooms). Every Phones setting is
+behaves while scrolling and how many tabs it has, **Tabs in Bar**, and More’s
+style and rooms). Every Phones setting is
 its own value; none copies the tablets’. A screen that follows All Screens
 shows the values it takes from them in place, under **From All Screens**,
 with one way to change them. What both share
@@ -113,6 +114,12 @@ always under **Rooms**.
 
 **Rooms in the menu** are A to Z, or in the screen’s room order (**Rooms in
 Menu**).
+
+**Arranging it on the page.** In Edit mode ([Arrange a page](Accessories#the-menu-the-tab-bar-and-the-room-order))
+the menu's pages and rooms have handles: drag a page within the top of the
+menu or Categories, or between them, and use its switch to take it out of the
+menu or bring it back. **Rooms** in the Edit bar opens the room order. The
+tab bar and More follow, and **Done** saves it all.
 
 **The Home Assistant section.** **Home Assistant Section** adds Home
 Assistant’s own pages to the menu, above Categories: Integrations,
@@ -192,7 +199,7 @@ Give it a status row with `custom:hk-room-status-card`:
 | Option | What it does |
 |---|---|
 | `area` | Required. One area or a list. |
-| `items` | Which kinds show, in this order. Default: [Status Rows → Room Pages](Status-Rows#settings). |
+| `items` | Which kinds show, in this order. Default: [Rooms → Status Row](Status-Rows#settings). |
 | `temperature`, `humidity` | A sensor to use instead of the area’s own. |
 | `entities` | The accessories on this page. Outlets, blinds, fans, locks and garage doors are then counted from this list rather than the whole area. |
 | `exclude` | Entities to leave out of the counts. |
