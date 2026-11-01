@@ -51,10 +51,8 @@ The [photo screensaver](Screensaver-and-Idle#5-add-the-photo-screensaver) (one o
 |---|---|
 | ![Night Mode: the clock a dim red on black](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-clock-night.webp) | ![A mosaic of four photos](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-mosaic.webp) |
 | Night Mode | A mosaic (public-domain photos standing in for yours) |
-| ![Home Energy on the screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-home-energy.webp) | ![Additional Screens over the clock](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-saver-additional.webp) |
-| [Home Energy](Screensaver-and-Idle#home-energy-and-additional-screens) | Additional Screens |
-| ![The Weather screen on the screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-weather.webp) | |
-| [Weather](Screensaver-and-Idle#weather) on the screensaver | |
+| ![Home Energy on the screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-home-energy.webp) | ![The Weather screen on the screensaver](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/saver-weather.webp) |
+| [Home Energy](Screensaver-and-Idle#home-energy-and-additional-screens) | [Weather](Screensaver-and-Idle#weather) on the screensaver |
 
 | | |
 |---|---|
@@ -187,8 +185,8 @@ More: [Live Sky](Live-Sky).
 | Music | Live TV |
 | ![Clean Areas](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-clean-areas.webp) | ![Alarm PIN](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-alarm-pin.webp) |
 | Clean Areas | Alarm PIN |
-| ![Screensaver Options](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-screensaver.webp) | ![The menu tab’s three sizes](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/menu-tab-sizes.webp) |
-| Screensaver Options | Menu Tab Size |
+| ![The Screensaver editor](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/screensaver-editor.webp) | ![The menu tab’s three sizes](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/menu-tab-sizes.webp) |
+| [Edit Screensaver](Screensaver-and-Idle#edit-screensaver) | Menu Tab Size |
 | ![Header & Sidebar](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-header-sidebar.webp) | ![Your Own Dashboards](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-yaml-reference.webp) |
 | Home Assistant Header & Sidebar | Your Own Dashboards |
 | ![Rooms, for all screens](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-rooms.webp) | ![A room’s own settings](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-room.webp) |
@@ -213,7 +211,7 @@ More: [Live Sky](Live-Sky).
 | [Status Chips](Status-Chips) | [Power Page](Energy#power-page-settings) |
 | ![Wall Tablets](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-wall-tablets.webp) | ![One wall tablet's page](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-tablet.webp) |
 | [Wall Tablets](Wall-Tablets) | A tablet’s page |
-| ![The screensaver's Clock Style](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/settings-clock-style.webp) | |
-| [Clock Style](Screensaver-and-Idle#a-clock) | |
+| ![The big element in the Screensaver editor: the time’s Face, Color, Size and Position](https://raw.githubusercontent.com/jazzphone/hk-frontend/main/docs/images/screensaver-editor-time.webp) | |
+| [The time’s face](Screensaver-and-Idle#a-clock) in the editor | |
 
 More: [HK Settings](HK-Settings).
